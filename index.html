@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Number Response</title>
+</head>
+<body>
+  <h2>Enter a number:</h2>
+  <input type="number" id="numInput">
+  <button onclick="checkNumber()">Submit</button>
+  <p id="output"></p>
+
+  <script>
+    function checkNumber() {
+      let varNum = parseInt(document.getElementById("numInput").value);
+      let message = "";
+
+      if (varNum > 10) {
+        message = "You're old mate!";
+      } else if (varNum < 5) {
+        message = "You wouldn't understand.";
+      } else {
+        message = "You're smart enough.";
+      }
+
+      document.getElementById("output").innerText = message;
+    }
+  </script>
+</body>
+</html>
